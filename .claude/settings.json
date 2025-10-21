@@ -1,0 +1,31 @@
+{
+  "hooks": {
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/edward/lecture/agent/calc_agent/.claude/subagent-logger.sh",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matchers": [
+          {
+            "tool_name": "Task"
+          }
+        ],
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/edward/lecture/agent/calc_agent/.claude/task-logger.sh",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

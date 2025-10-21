@@ -1,0 +1,8 @@
+# Log files
+.claude/subagent.log
+.claude/task-completion.log
+
+# Temporary files
+*.tmp
+*.swp
+*~
